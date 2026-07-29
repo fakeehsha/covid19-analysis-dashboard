@@ -1,0 +1,103 @@
+# COVID-19 Data Analysis Dashboard
+
+An interactive COVID-19 data analytics dashboard built using **Microsoft Excel** and **Power BI**. This project transforms raw COVID-19 data into meaningful insights through data cleaning, transformation, visualization, and KPI analysis.
+
+---
+
+## Project Overview
+
+The objective of this project is to analyze global COVID-19 data to identify trends, compare the impact across countries and continents, and present key metrics through an interactive dashboard.
+
+The project demonstrates the complete data analytics workflow, including data preparation, analysis, dashboard development, and insight generation.
+
+---
+
+## Objectives
+
+- Analyze global COVID-19 cases and deaths.
+- Compare COVID-19 statistics across countries and continents.
+- Track monthly trends in confirmed cases.
+- Calculate key performance indicators (KPIs).
+- Build an interactive dashboard for data exploration.
+- Generate actionable insights from the data.
+
+---
+
+## Tools & Technologies
+
+- Microsoft Excel
+  - Data Cleaning
+  - Data Preparation
+- Power BI
+  - Data Modeling
+  - DAX Measures
+  - Interactive Dashboard
+- Power Query
+  - Data Transformation
+
+---
+
+##  Data Cleaning
+
+The following preprocessing steps were performed:
+
+- Removed duplicate records
+- Handled missing values
+- Corrected inconsistent data formats
+- Converted date columns to the appropriate format
+- Standardized country names
+- Verified data types
+- Prepared the dataset for visualization
+
+---
+
+##  Dashboard Features
+
+The dashboard includes:
+
+-  Total Cases KPI
+-  Total Deaths KPI
+-  Fatality Rate KPI
+-  Total Countries KPI
+-  Monthly Cases Trend
+-  Top 10 Countries by Cases
+-  Cases by Continent
+-  Cases vs Deaths Analysis
+-  Population vs Cases Scatter Plot
+-  Interactive Filters (Country, Continent, Date)
+
+---
+
+## Key Insights
+
+- Identified the countries with the highest number of COVID-19 cases.
+- Compared fatality rates across different regions.
+- Analyzed monthly growth patterns in confirmed cases.
+- Visualized continent-wise distribution of COVID-19 cases.
+- Explored the relationship between population size and reported cases.
+
+---
+
+## Skills Demonstrated
+
+- Data Cleaning
+- Data Transformation
+- Data Analysis
+- Data Visualization
+- Dashboard Development
+- KPI Design
+- DAX
+- Power Query
+- Excel
+- Power BI
+- Business Intelligence
+- Analytical Thinking
+
+---
+
+##  Author
+
+**Fakeeh sha hassan**
+
+Aspiring Data Analyst passionate about transforming data into actionable insights using Excel, SQL, Power BI, and data visualization techniques.
+
